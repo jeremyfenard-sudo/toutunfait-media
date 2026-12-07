@@ -1,0 +1,22 @@
+Le Big One a déjà son scénario.
+
+En 2008, l'USGS a simulé la grande rupture du sud de la faille de San Andreas, en Californie : un séisme de magnitude 7,8 sur 300 km de faille, de la mer de Salton à Lake Hughes. Le scénario ShakeOut compte environ 1 800 morts, dont la moitié dans les incendies, et environ 200 milliards de dollars de pertes, 213 au tableau détaillé.
+
+Les deux plaques glissent l'une contre l'autre, mais la faille reste bloquée et accumule l'effort. En 1857, elle a lâché sur environ 300 km. Depuis, à environ 3,5 cm par an, la plaine de Carrizo a rechargé environ 5 à 6 m, autant que ce que 1857 y avait libéré. Les tranchées dans les sédiments donnent un intervalle moyen d'environ un siècle à un siècle et demi, avec des écarts de 30 à 300 ans.
+
+À préciser
+– ShakeOut est un scénario, pas une prévision : « The earthquake modeled here may never happen », écrit le rapport.
+– Les 53 % viennent du modèle UCERF3 : la probabilité d'un séisme de magnitude 6,7 ou plus sur le sud de San Andreas, de Parkfield à Coachella, entre 2014 et 2043. Aucune probabilité n'est publiée pour un M 7,8 : les seuils du modèle sont 6,7, 7, 7,5, 7,7 et 8.
+– Le 1857 se mesure selon les sources entre 300 et 360 km de rupture.
+– La route fendue du début et de la fin est une illustration. Une faille coulissante comme San Andreas décale le sol à l'horizontale, elle ne s'ouvre pas en crevasse.
+
+Sources
+USGS Open-File Report 2008-1150 (Jones et al., le scénario ShakeOut) et Circulaire 1324 ; UCERF3, Field et al., BSSA 2015, et USGS Fact Sheet 2015-3009 ; fiche USGS du séisme de Fort Tejon (1857) ; Sieh et Jahns 1984 ; Zielke et al., Science 2010 ; sédiments : Sieh et al. 1989 (Pallett Creek), Weldon et al. 2004 (Wrightwood), Philibosian et al. 2011 (Coachella).
+
+Images
+La route fendue de Los Angeles : image générée.
+Secousses du scénario : données ShakeMap de l'USGS, domaine public, recalculées sur la carte.
+Carte : Natural Earth, faille d'après la base Qfaults de l'USGS, domaine public.
+Bloc de terrain, coupe des sédiments, pièce : schémas.
+
+#toutunfait #sciences #seisme #sanandreas #californie
