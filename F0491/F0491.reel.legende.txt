@@ -1,0 +1,21 @@
+Le paradoxe de Fermi : si la vie est banale, la galaxie devrait en être pleine. Or personne.
+
+Vers l'été 1950, à Los Alamos, Enrico Fermi déjeune avec Emil Konopinski, Edward Teller et Herbert York, et lance « Where is everybody? ». Le raisonnement qui porte son nom tient en trois étapes : au moins 300 millions de planètes où l'eau pourrait être liquide (Kepler, lecture la plus prudente de la NASA), un disque galactique qui se forme depuis 13 milliards d'années, et une civilisation qui, en sautant d'étoile en étoile à 10 % de la vitesse de la lumière, traverserait la galaxie en 650 000 ans (Hart, 1975).
+
+À préciser
+– 1950 est la date la plus probable : c'est la déduction de l'enquête de Jones (1985), confirmée par Konopinski ; York penchait pour 1951.
+– Les 650 000 ans supposent aucune pause entre les sauts. Avec des pauses aussi longues que les voyages, Hart double le chiffre. C'est un modèle, pas une mesure.
+– Les trois pistes restent des hypothèses : la Terre rare (Ward et Brownlee), des civilisations trop brèves (le terme L de l'équation de Drake ; Newman et Sagan), un filtre peut-être encore devant nous (Hanson, essai non publié en revue).
+– Le jacuzzi est un calcul de Wright et al. (2018) : environ 8 000 litres sur 1,335 × 10²¹ litres d'océans, sur les relevés radio publiés jusqu'en 2018.
+
+Sources
+E. M. Jones, LA-10311-MS, Los Alamos (1985) ; M. Hart, QJRAS 16 (1975) ; NASA (2020) et Bryson et al., AJ 161 (2021) ; Xiang et Rix, Nature 603 (2022) ; SETI Institute, « The Drake Equation » ; Newman et Sagan, rapport NASA (1978), Icarus 46 (1981) ; R. Hanson, « The Great Filter » (1998) ; Ward et Brownlee, Rare Earth (2000), résumé par J. Cramer ; Wright, Kanodia et Lubar, AJ 156 (2018).
+
+Images
+Le radiotélescope sous la Voie lactée, les microbes : image générée. Le déjeuner de Los Alamos : image générée · reconstitution.
+Enrico Fermi : Department of Energy, domaine public.
+La Voie lactée vue par Gaia : ESA/Gaia/DPAC, CC BY-SA 3.0 IGO.
+Télescope de Green Bank : NRAO/AUI/NSF, CC BY 4.0.
+Galaxie, frise et océan : schémas calculés, pas des cartes du ciel.
+
+#toutunfait #sciences #espace #fermi #extraterrestres
