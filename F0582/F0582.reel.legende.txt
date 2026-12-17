@@ -1,0 +1,20 @@
+Un frigo ne fabrique pas de froid.
+
+Il déplace la chaleur. Un fluide tourne en circuit fermé entre quatre pièces. Liquide et sous forte pression, il traverse le détendeur (dans un frigo domestique, un tube très fin) : sa pression chute, et sa température avec. Dans l'évaporateur, à l'intérieur du frigo, il s'évapore, et pour s'évaporer il prend la chaleur de l'air et des aliments. Le compresseur le comprime, ce qui le rend plus chaud que la pièce. Dans la grille noire, à l'arrière ou en dessous, il cède cette chaleur à la cuisine et redevient liquide. Puis le tour recommence.
+
+La chaleur qui sort derrière un frigo, c'est celle prise aux aliments, plus l'énergie du compresseur. Pour refroidir ses aliments, un frigo chauffe la cuisine.
+
+À préciser
+– « Produire du froid » reste le terme du métier : le démenti porte sur la physique (la chaleur est déplacée, pas le froid créé), pas sur un mot faux.
+– La vidéo simplifie : formes, place de l'évaporateur (paroi du fond, parfois dans le freezer) et longueurs des flèches du bilan sont schématiques, sans valeur pour un frigo donné.
+
+Sources
+Penn State University, cours EGEE 102 « Energy Conservation for Environmental Protection », leçon 6.4 « Refrigerators ».
+Mines Paris – PSL, portail Thermoptim, « Modéliser et simuler les technologies énergétiques », § 1.4 « Machine de réfrigération », octobre 2017.
+HyperPhysics, R. Nave, Georgia State University, pages « Refrigerator » et « Heat Pump ».
+
+Images
+Ouverture : image générée.
+Frigo, circuit et bilan : dessinés d'après la disposition décrite par Penn State et Mines Paris.
+
+#toutunfait #sciences #physique #frigo #cultureg
