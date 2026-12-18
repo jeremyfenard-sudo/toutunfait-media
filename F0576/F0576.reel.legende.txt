@@ -1,0 +1,23 @@
+Il y a aussi une marée du côté opposé à la Lune.
+
+Sur la plupart des côtes, la mer monte deux fois par jour, avec une seule Lune. La raison : la Lune attire plus fort ce qui est près d'elle. Toute la Terre est tirée vers elle, mais pas d'un bloc : l'océan proche plus fort que le centre, le centre plus fort que l'océan d'en face. L'océan proche prend de l'avance, l'océan d'en face reste en arrière : la Terre s'écarte de lui. D'où deux bosses, l'une vers la Lune, l'autre à l'opposé. La mer d'en face monte parce que la Lune tire la Terre plus fort qu'elle. La Terre tourne sous ces deux bosses, et chaque côte en traverse deux. Comme la Lune avance sur son orbite, dans le même sens que la Terre tourne, son jour dure 24 heures et 50 minutes : la pleine mer revient toutes les 12 heures 25, en moyenne.
+
+Les continents déforment le schéma. Mesuré par la NOAA du 1er au 3 juin 2026 : New York (The Battery) a eu deux pleines mers par jour, Pensacola, dans le golfe du Mexique, une seule.
+
+À préciser
+– Le schéma est un modèle d'équilibre : continents, profondeur et forme des bassins font de la marée réelle une onde. Il existe des côtes à deux marées par jour (Brest, la Manche), mixtes (côte ouest des États-Unis) ou à une seule (une partie du golfe du Mexique, Do Son au Vietnam).
+– 12 h 25 est une moyenne. Les bosses ne sont pas exactement alignées sur la Lune : elles sont un peu en avance.
+– La vidéo simplifie : Lune dans le plan de l'équateur, distances, épaisseur des bosses, longueur des flèches et écarts entre les billes très exagérés. Le Soleil ajoute une marée plus faible (vives-eaux, mortes-eaux).
+
+Sources
+NOAA National Ocean Service, tutoriel « Tides and Water Levels » : « Frequency of Tides - The Lunar Day » et « Types and Causes of Tidal Cycles ».
+Shom, fiche « Prédiction de marée », mai 2024.
+NASA Science, « Tides ».
+Stéfan Renner, « Marées océaniques et astronomie », Université de Lille, 2020.
+NOAA CO-OPS, hauteurs d'eau mesurées et vérifiées, stations 8518750 (The Battery) et 8729840 (Pensacola).
+
+Images
+Ouverture : image générée.
+Globe : terres Natural Earth (domaine public). Courbes : données NOAA. Schémas calculés.
+
+#toutunfait #sciences #marees #lune #cultureg
