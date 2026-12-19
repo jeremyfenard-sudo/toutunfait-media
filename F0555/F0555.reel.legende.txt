@@ -1,0 +1,22 @@
+Une banque crée l'argent qu'elle prête.
+
+L'image habituelle : des épargnants déposent leur argent, la banque le reprête. En mars 2014, la Banque d'Angleterre écrit que ça se passe surtout dans l'autre sens : c'est le prêt qui crée le dépôt. Quand une banque accorde un prêt de 10 000 euros, elle inscrit au même instant 10 000 euros sur le compte de l'emprunteur. Deux lignes dans son bilan : le prêt à l'actif, le dépôt au passif. Ce dépôt n'existait nulle part avant : c'est de la monnaie neuve. Quand le prêt est remboursé, ces euros disparaissent.
+
+Voilà pourquoi la monnaie est aujourd'hui surtout faite de lignes sur des comptes : 91 % dans la zone euro en 2025, selon la Banque de France. Les billets, eux, viennent de la banque centrale. Et la création a ses limites : il faut que le prêt rapporte, que la réglementation l'autorise, et c'est la banque centrale qui fixe ses taux.
+
+À préciser
+– Le mécanisme vaut pour la monnaie des comptes (scripturale). Une banque qui doit fournir des billets à ses clients les obtient auprès de la banque centrale.
+– La Banque d'Angleterre écrit que les banques ne sont pas « simplement » des intermédiaires : l'épargne compte toujours. Une banque peut perdre au profit d'autres banques une partie des dépôts qu'elle crée, et doit alors les refinancer.
+– Le remboursement détruit la monnaie du capital remboursé ; les intérêts vont au résultat de la banque.
+– Les 91 % (billets et pièces : le reste) portent sur la zone euro en 2025 ; la Banque d'Angleterre donnait 97 % pour le Royaume-Uni en décembre 2013 : deux périmètres différents.
+– Les pièces en euros sont émises par les Trésors nationaux, pas par la banque centrale : la flèche de la vidéo ne porte que les billets.
+– Bilan, contrat et barre sont schématiques.
+
+Sources
+McLeay M., Radia A., Thomas R., « Money creation in the modern economy », Bank of England Quarterly Bulletin 2014 Q1, p. 14-27 (14 mars 2014).
+Banque de France, L'éco en bref, « Comment est créée la monnaie ? », mise à jour du 19 novembre 2026.
+
+Images
+Dessinées d'après le mécanisme décrit par la Banque d'Angleterre et la Banque de France. Ouverture : image générée.
+
+#toutunfait #economie #monnaie #banque #cultureg
