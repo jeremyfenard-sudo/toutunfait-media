@@ -1,0 +1,24 @@
+Dans un moteur à essence à quatre temps, celui des voitures, un seul temps sur quatre pousse le piston.
+
+Un moteur à quatre temps enchaîne quatre courses de piston, soit deux tours de vilebrequin. Admission : le piston descend et aspire le mélange d'air et d'essence. Compression : il remonte et le comprime. Explosion : une étincelle l'enflamme et les gaz chauds repoussent le piston, la seule course où le gaz travaille. Échappement : il remonte et chasse les gaz brûlés. La bielle change ce va-et-vient en rotation.
+
+Ce cycle, l'ingénieur français Alphonse Beau de Rochas le décrit en 1862, dans un brevet et un mémoire imprimé à Paris. L'Allemand Nicolaus Otto fait tourner son moteur en mars 1876 et obtient son brevet en 1877. En 1888, la cour de Paris juge que le cycle avait été « antérieurement décrit et breveté par Beau de Rochas ».
+
+À préciser
+– Otto avait déjà découpé son procédé en quatre phases dès 1861, sur un moteur qui a éclaté ; rien n'indique qu'il ait lu Beau de Rochas.
+– « Explosion » est le nom d'usage du troisième temps : c'est une combustion rapide du mélange.
+– L'étincelle est celle des moteurs à essence actuels ; Beau de Rochas comptait sur l'auto-inflammation, Otto allumait à la flamme.
+– Un monocylindre passe les trois autres temps sur l'élan de son volant ; une voiture a plusieurs cylindres décalés qui se relaient : à quatre cylindres, une poussée par demi-tour.
+– La vidéo simplifie : un monocylindre schématique, proportions et levées de soupapes sans valeur pour un moteur donné ; les cames qui ouvrent les soupapes sont dessinées sans être nommées.
+
+Sources
+NASA Glenn Research Center, « 4-Stroke Internal Combustion Engine ».
+M. Walckenaer, « L'invention de Beau de Rochas », Bulletin de la Société d'encouragement pour l'industrie nationale, 1938 (Cnum).
+H. C. Graf von Seherr-Thoß, « Otto, Nicolaus August », Neue Deutsche Biographie 19, 1999.
+Dugald Clerk, The Gas and Oil Engine, 1897.
+
+Images
+Ouverture : image générée.
+Moteur en coupe : dessiné d'après le cycle décrit par la NASA.
+
+#toutunfait #sciences #moteur #mecanique #cultureg
