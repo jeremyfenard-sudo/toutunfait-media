@@ -1,0 +1,24 @@
+Le Sahara est sec parce que l'air qui y descend a déjà laissé son eau en pluie au-dessus de l'équateur.
+
+À l'équateur, l'air chaud et humide monte jusqu'à environ 17 km. En montant, il se refroidit et perd son eau en orages. Là-haut, cet air devenu sec part vers le nord et vers le sud, puis redescend vers 30° de latitude. En descendant, il se comprime et se réchauffe, ce qui empêche les nuages de se former. Sous ces branches qui descendent s'alignent les grands déserts chauds : Sahara et Arabie au nord, Kalahari et Australie au sud. Au sol, l'air repart vers l'équateur : ce sont les alizés.
+
+La boucle porte le nom de l'Anglais George Hadley, qui propose en 1735 une circulation de l'air pour expliquer les alizés.
+
+À préciser
+– Hadley n'expliquait que les alizés : il ne parle ni de pluie, ni de déserts, ni des 30°, et fait redescendre l'air « au-delà des tropiques », là où soufflent les vents d'ouest. La boucle qui s'arrête vers 30° et le lien avec les déserts sont la météorologie moderne.
+– La limite de la boucle va de 30° (Penn State, CMMAP) à 30-40° (Met Office). « 17 km » est l'altitude de la tropopause à l'équateur.
+– La descente d'air explique la bande des déserts, pas chaque désert à elle seule ; le Kalahari est en partie semi-aride.
+– Coupe schématique, en moyenne sur l'année : hauteurs très exagérées, le long de l'Afrique (vers 20° E). Sur le globe, la bande pâle autour des 30° est indicative ; « Arabie » y est le Rub al-Khali, « Australie » trois de ses déserts (Grand Désert de sable, Gibson, Grand Désert Victoria).
+
+Sources
+Penn State University, METEO 7 « An Introduction to Climate Sciences » et METEO 3 « Weather Revealed », leçon « Subtropical Highs ».
+Met Office, « Global circulation patterns ».
+MIT, « Weather in a Tank », « General Circulation: Atmosphere – Hadley ».
+Colorado State University, CMMAP, « Atmospheric Circulation – Hadley Cells ».
+George Hadley, « Concerning the Cause of the General Trade-Winds », Philosophical Transactions, 1735.
+
+Images
+Ouverture : image générée.
+Coupe de l'atmosphère : schéma calculé. Globe : côtes et contours des déserts Natural Earth (domaine public).
+
+#toutunfait #geographie #sahara #climat #cultureg
