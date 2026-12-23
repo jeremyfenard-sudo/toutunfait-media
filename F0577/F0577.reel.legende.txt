@@ -1,0 +1,29 @@
+Le carbone 14 date ce qui a vécu : tant qu'un être vit, il en reçoit ; à sa mort, l'apport cesse et le carbone 14 se désintègre, moitié par moitié, environ tous les 5 700 ans.
+
+Dans l'air, les rayons cosmiques changent de l'azote 14 en carbone 14. Les plantes l'absorbent, les animaux les mangent : vivants, ils en reçoivent sans cesse. À la mort, il n'est plus renouvelé et redevient de l'azote 14. On mesure ce qui reste et on le compare au vivant : un quart, c'est environ 11 400 ans.
+
+Libby l'a vérifiée sur des bois d'âge connu, dont du cèdre de la pyramide sud de Snéfrou, à Dahchour. Prix Nobel de chimie en 1960. Les laboratoires calculent encore l'âge « conventionnel » avec sa demi-vie de 5 568 ans : gardée par convention à Cambridge en 1962, quand on mesurait déjà 5 730 ± 40 ans, puis inscrite en 1977 dans la définition de l'âge conventionnel.
+
+À préciser
+– Valeur retenue aujourd'hui : 5 700 ± 30 ans (DDEP, LNHB). 5 568, moyenne pondérée de quatre mesures dont celle de Libby, est plus courte de 2,3 % (2,8 % face aux 5 730 de 1962).
+– L'étalonnage sur les cernes des arbres rattrape aussi les variations du carbone 14 de l'air au fil des siècles.
+– Pour un os, on date le collagène, une fraction exposée à la contamination.
+– Âges comptés « avant le présent », fixé à 1950. Au-delà d'environ 50 000 ans, il reste trop peu de carbone 14 pour mesurer.
+– Les plantes trient un peu les isotopes et les êtres marins puisent dans un carbone plus pauvre : deux écarts corrigés à part.
+– À l'image, le carbone 14, infime fraction du carbone, est très grossi ; 11 400 ans est un exemple.
+
+Sources
+W. F. Libby, conférence Nobel « Radiocarbon dating », 1960.
+Radiocarbon vol. 5, éditorial, 1963.
+M. Stuiver et H. A. Polach, Radiocarbon 19(3), 1977.
+LNE-LNHB/CEA, table du C-14 (évaluation DDEP).
+A. J. Fleisher (NIST), Nature Physics 17, 2021.
+L. A. Currie (NIST), 2004.
+
+Images
+Ouverture : image générée.
+Libby, 1974 : Willy Pragher, Landesarchiv Baden-Württemberg, CC BY 3.0 DE, Commons.
+Pyramide rhomboïdale (sud) de Snéfrou : Lexie, CC BY 2.0, Commons.
+Schémas, courbe et barres : calculés d'après les sources.
+
+#toutunfait #sciences #carbone14 #datation #cultureg
