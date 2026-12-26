@@ -1,0 +1,26 @@
+Un ouragan tire sa force de la pluie qu'il fabrique.
+
+Sur une mer à au moins 26 °C, l'eau s'évapore et la vapeur emporte la chaleur de l'océan. Cet air chaud et humide monte. En altitude, la vapeur se condense en pluie et rend sa chaleur à l'air, qui monte encore. En bas, la pression baisse et aspire l'air de la mer : la boucle s'entretient. La rotation de la Terre (la force de Coriolis) fait tourner cet appel d'air. Près de l'équateur, où cet effet s'annule, la spirale ne prend presque jamais.
+
+Pour un ouragan moyen, la NOAA estime à environ 600 000 milliards de watts la chaleur libérée par la pluie. Le vent n'en garde qu'environ 1 sur 400.
+
+À préciser
+– Le chiffre d'énergie est un ordre de grandeur calculé, pas une mesure (pluie moyenne de 1,5 cm par jour sur un disque de 665 km de rayon, Gray, 1981). Le 1 sur 400 est recalculé à partir des deux chiffres de la NOAA (chaleur et vent, d'après Emanuel, 1999).
+– La même FAQ donne ailleurs une estimation plus basse : 50 000 à 200 000 milliards de watts pour un ouragan développé, dont moins de 10 % passe au vent.
+– Le seuil de 26 °C vaut sur au moins 50 m de profondeur (Météo-France) ; la NASA écrit 26,5 °C.
+– « Presque jamais » : le typhon Vamei s'est formé à 1,5° de l'équateur en 2001, le premier connu si près.
+– Coriolis est trop faible pour décider du sens de l'eau dans un lavabo (NOAA).
+– La spirale tourne à l'inverse des aiguilles d'une montre, comme dans l'hémisphère nord ; au sud, dans l'autre sens.
+
+Sources
+NOAA, « Hurricane FAQ » (C. Landsea).
+NASA Earth Observatory, « Hurricanes: The Greatest Storms on Earth ».
+Météo-France Antilles-Guyane, « Conditions de formation » des cyclones.
+K. Emanuel (MIT), « Limits on Hurricane Intensity ».
+Chang, Liu et Kuo, « Typhoon Vamei », Geophysical Research Letters, 2003.
+
+Images
+Illustrations générées, certaines animées par Kling (Higgsfield), pas des images d'ouragans réels.
+Globe : trajectoires des cyclones de force ouragan, 1980-2025 (partie tropicale), IBTrACS v04r01, NOAA NCEI, et côtes Natural Earth (domaine public).
+
+#toutunfait #sciences #ouragan #meteo #cultureg
