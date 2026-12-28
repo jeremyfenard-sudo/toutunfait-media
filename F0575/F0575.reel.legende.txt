@@ -1,0 +1,21 @@
+Une aile fait voler un avion en courbant l'air.
+
+Sa forme et son inclinaison dévient l'air vers le bas. En le courbant, elle crée une pression plus basse au-dessus et plus haute en dessous, et cet écart pousse l'aile vers le haut. Beaucoup de manuels donnent une autre explication : l'air du dessus, au chemin plus long, accélérerait pour rejoindre l'air du dessous au bord arrière. La NASA la range parmi les explications fausses. À Cambridge, Holger Babinsky a lâché ensemble des bouffées de fumée autour d'une aile en soufflerie : celle du dessus arrive la première au bord arrière. L'air du dessus va bien plus vite, mais ne rejoint pas l'air du dessous. Un avion en papier, à l'aile plate, vole ; un avion de voltige vole sur le dos.
+
+À préciser
+– Bernoulli n'est pas faux (la NASA l'écrit) : ce qui est faux, c'est la raison donnée, le rattrapage, qui prédit une portance bien plus faible que celle observée. Si les deux flux arrivaient ensemble, ajoute Babinsky, l'aile ne porterait pas.
+– L'écart de pression et l'air dévié vers le bas ne sont pas deux causes successives, mais deux descriptions du même phénomène (courbure des lignes de courant chez Babinsky, action et réaction chez la NASA).
+– L'avion en papier et l'avion sur le dos volent grâce à leur inclinaison (l'angle d'attaque), selon la NASA et Babinsky.
+– Coupes et soufflerie du film : calculées (écoulement sans viscosité) d'après le principe de l'expérience de Babinsky, pas ses images.
+
+Sources
+NASA Glenn, Beginner's Guide to Aeronautics, « Equal Transit Theory » et « What is Lift? ».
+H. Babinsky (Cambridge), « How do wings work? », Physics Education, 2003.
+Université de Cambridge, « How wings really work », 2012.
+
+Images
+Figure du « temps de transit égal » : NASA Glenn, Beginner's Guide to Aeronautics (domaine public), intacte, barrée d'un trait ajouté.
+Coupes d'aile, champ de pression et soufflerie : calculés (profil de Joukowski, écoulement potentiel).
+Illustrations générées, certaines animées par Kling (Higgsfield) : aucun avion réel ni aucune compagnie.
+
+#toutunfait #sciences #aviation #physique #cultureg
