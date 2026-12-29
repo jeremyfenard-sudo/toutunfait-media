@@ -1,0 +1,26 @@
+Internet traverse les océans par le fond.
+
+Environ 99 % du trafic internet mondial passe dans des câbles posés au fond des mers (UIT). Au large, un câble est gros comme un tuyau d'arrosage : 17 à 21 mm de diamètre. Des lasers y changent les données en impulsions de lumière, dans des fibres fines comme un cheveu. Près des côtes, il est enterré à 0,5 à 1 m sous le fond, couramment jusqu'à 1 000 à 1 500 m de profondeur ; plus loin, il est posé. À l'arrivée, une station d'atterrissage remet les données sur les réseaux terrestres.
+
+En 1858, sur le premier câble transatlantique, le message de 98 mots de la reine Victoria au président Buchanan avait mis 16 à 17 heures. La pêche (40,8 %) et les ancres (15,8 %) causent plus de la moitié des pannes recensées depuis 1959.
+
+À préciser
+– 1858 : « près de 16 heures » (IEEE Spectrum), 16 h 30 (History Today), 17 h (The Henry Ford). La ligne a lâché quelques semaines plus tard.
+– Les requins ont abîmé au moins 28 câbles télégraphiques entre 1901 et 1957 ; l'ICPC ne relève plus aucune panne par morsure depuis 2006 (relevés jusqu'à fin 2020).
+– Pêche et ancres : 56,6 % des pannes de la base de l'ICPC, 17,8 % restant de cause inconnue ; TeleGeography écrit « deux tiers ».
+– Profil du fond schématique : profondeurs à l'échelle, pas les distances ni l'épaisseur de sable.
+– Coupe du câble à l'échelle de son diamètre (19 mm), couches intérieures indicatives.
+
+Sources
+UIT, « Submarine cable resilience ».
+ICPC, « Submarine Cable Protection and the Environment », 2021 et 2024.
+TeleGeography, « Submarine Cable FAQ ».
+A. Marsh, « A Bold, Beautiful Failure », IEEE Spectrum, 2019.
+G. Cookson, « The Transatlantic Telegraph Cable », History Today, 2000.
+
+Images
+Illustrations générées, certaines animées par Kling (Higgsfield), pas des images de câbles, navires ou lieux réels.
+Coupe du câble et profil du fond : dessins calculés, Tout un fait.
+R. C. Dudley, « H.M.S. Agamemnon Laying the Atlantic Telegraph Cable in 1858 », aquarelle, 1865-1866, Metropolitan Museum of Art (CC0).
+
+#toutunfait #sciences #internet #cablessousmarins #cultureg
